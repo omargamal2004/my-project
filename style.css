@@ -1,0 +1,100 @@
+/*!imports  */
+
+/* ! reset */
+*{
+    background-color: hsl(0, 0%, 12%);
+}
+
+/* ! global */
+
+
+p{
+    color: hsl(75, 94%, 57%) ;
+}
+
+
+h1,div , .bio{
+    color: hsl(0, 0%, 100%) ;
+}
+
+.avatar{
+    width: 80ox;
+    height: 80px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+body{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(0, 0%, 8%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.card{
+    background:hsl(0, 0%, 12%);
+    color: white;
+    padding: 60px;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    width: 300px;
+    height: 500px;
+}
+
+.links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+
+}
+    .links{
+
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        color: white;
+        margin: 5px 0;
+        gap: 5px;
+    }
+
+
+.btn{
+    background-color: #333;
+    color: white;
+    padding: 5px;
+    display: block;
+    width: 99%;
+   
+}
+
+
+
+
+    
+.color{
+color: #f4c842;
+ font-size: 14px;
+}
+
+
+
+
+
+
+
+/* ! main */
+/* ! media */
